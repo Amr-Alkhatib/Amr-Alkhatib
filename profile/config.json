@@ -1,0 +1,93 @@
+{
+  "username": "Amr-Alkhatib",
+  "name": "AMR",
+  "fullName": "Amr Alkhatib",
+  "role": "Information Engineering student at TUM who builds AI agents and cinematic web apps",
+  "location": "Heilbronn, Germany",
+
+  "photo": {
+    "file": "photo.jpg",
+    "crop": null,
+    "mask": [
+      { "cx": 0.53, "cy": 0.40, "rx": 0.31, "ry": 0.42 },
+      { "cx": 0.56, "cy": 1.04, "rx": 0.56, "ry": 0.44 }
+    ]
+  },
+
+  "about": [
+    { "message": "Building jobagent3mr: it finds jobs and asks first", "date": "today" },
+    { "message": "Learning to ship: CI on Windows, macOS and Linux", "date": "this week" },
+    { "message": "Shipped Emi, a voice agent that runs my Windows PC", "date": "last month" },
+    { "message": "git init: first front-end job at Xcore", "date": "2022" }
+  ],
+
+  "stack": [
+    { "name": "Python", "icon": "python" },
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "React", "icon": "react" },
+    { "name": "Vite", "icon": "vite" },
+    { "name": "Three.js", "icon": "threedotjs" },
+    { "name": "GSAP", "icon": "gsap" },
+    { "name": "Django", "icon": "django" },
+    { "name": "PostgreSQL", "icon": "postgresql" },
+    { "name": "Supabase", "icon": "supabase" },
+    { "name": "Playwright", "icon": "playwright" },
+    { "name": "pytest", "icon": "pytest" },
+    { "name": "GitHub Actions", "icon": "githubactions" },
+    { "name": "Fedora", "icon": "fedora" },
+    { "name": "Gemini", "icon": "googlegemini" },
+    { "name": "Claude", "icon": "claude" }
+  ],
+
+  "projects": [
+    {
+      "name": "jobagent3mr",
+      "url": "https://github.com/Amr-Alkhatib/jobagent3mr",
+      "description": "Finds working-student jobs, scores each one with readable rules, drafts the letter with Claude and only sends what I allow.",
+      "language": "Python",
+      "tags": ["agent", "Playwright", "Claude"]
+    },
+    {
+      "name": "Emi",
+      "url": "https://github.com/Amr-Alkhatib/Emi",
+      "description": "A voice assistant for Windows that uses the PC through 37 tools and asks before anything risky.",
+      "language": "Python",
+      "tags": ["voice", "Whisper", "Gemini"]
+    },
+    {
+      "name": "Wanderly",
+      "url": "https://github.com/Amr-Alkhatib/wanderly",
+      "description": "A travel recommender with a transparent per-factor score; the LLM explains matches but never ranks them.",
+      "language": "Python",
+      "tags": ["Django", "three.js", "GSAP"]
+    },
+    {
+      "name": "TruckOps",
+      "url": "https://github.com/Amr-Alkhatib/truckops03",
+      "description": "Booking and fleet planning for a food-truck caterer, with German permit, noise and VAT rules built in.",
+      "language": "TypeScript",
+      "tags": ["React", "Supabase", "solver"]
+    }
+  ],
+
+  "links": [
+    { "label": "GitHub", "url": "https://github.com/Amr-Alkhatib", "icon": "github" },
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/amralkhatib86", "icon": "linkedin" },
+    { "label": "Website", "url": "https://amralkhatib.de", "icon": "website" },
+    { "label": "Email", "url": "mailto:amr.alkhatib@tum.de", "icon": "email" }
+  ],
+
+  "languages": { "max": 5, "hide": [] },
+
+  "colors": {
+    "light": {
+      "card": "#FBF3EC", "border": "#EAD3CC", "text": "#1E0B0C", "secondary": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "card": "#140A0B", "border": "#2E1A1C", "text": "#FBF3EC", "secondary": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  }
+}
