@@ -82,11 +82,11 @@
 
   "colors": {
     "light": {
-      "card": "#FBF3EC", "border": "#EAD3CC", "text": "#1E0B0C", "secondary": "#7A5E5A",
+      "card": "#FFFFFF", "border": "#EAD3CC", "text": "#1E0B0C", "secondary": "#7A5E5A",
       "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
     },
     "dark": {
-      "card": "#140A0B", "border": "#2E1A1C", "text": "#FBF3EC", "secondary": "#A98F8B",
+      "card": "#0D1117", "border": "#2E1A1C", "text": "#FBF3EC", "secondary": "#A98F8B",
       "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
     }
   }

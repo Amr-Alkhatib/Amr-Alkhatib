@@ -44,7 +44,9 @@ export function themes(config) {
     const c = config.colors[mode];
     out[mode] = { mode, bg: c.card, border: c.border, text: c.text, muted: c.secondary, sq: c.squares,
       // 7 shades of the accent for the photo, from just above "empty" to full
-      shades: Array.from({ length: 7 }, (_, i) => ramp(c.squares, (i + 1) / 7)) };
+      shades: Array.from({ length: 7 }, (_, i) => ramp(c.squares, (i + 1) / 7)),
+      // inner panels (behind the photo, the name, chips) sit one small step off the card
+      panel: mix(c.card, c.squares[0], 0.6) };
   }
   return out;
 }
@@ -144,12 +146,21 @@ const LINE_ICONS = {
   website: 'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM3 12h18M12 3c2.6 2.6 3.8 5.6 3.8 9s-1.2 6.4-3.8 9c-2.6-2.6-3.8-5.6-3.8-9S9.4 5.6 12 3z',
   playwright: 'M3 5h18v14H3zM3 9h18M6 7h.1M8.5 7h.1M10.5 12v5l4.5-2.5z',
   code: 'M8.5 7 3.5 12l5 5M15.5 7l5 5-5 5M13.5 4.5l-3 15',
+  repo: 'M5 4.5A1.5 1.5 0 0 1 6.5 3H19v15H6.5A1.5 1.5 0 0 0 5 19.5zM5 19.5A1.5 1.5 0 0 0 6.5 21H19M9 7h6',
 };
+// brand colours for the line icons, where a brand has one
+const LINE_HEX = { linkedin: '#0A66C2', playwright: '#2EAD33' };
+
+// WCAG contrast between two colours
+const lum = (hex) => { const [r, g, b] = hexToRgb(hex).map(toLin); return 0.2126 * r + 0.7152 * g + 0.0722 * b; };
+export const contrast = (a, b) => { const [x, y] = [lum(a), lum(b)].sort((m, n) => n - m); return (x + 0.05) / (y + 0.05); };
+// a logo's own colour, unless it would be hard to see on this background
+export const brandOn = (hex, bg, fallback) => (hex && contrast(hex, bg) >= 1.9 ? hex : fallback);
 export function icon(slug) {
   const key = 'si' + slug.charAt(0).toUpperCase() + slug.slice(1);
   const si = simpleIcons[key];
-  if (si) return { kind: 'fill', path: si.path, title: si.title };
-  return { kind: 'line', path: LINE_ICONS[slug] || LINE_ICONS.code, title: slug };
+  if (si) return { kind: 'fill', path: si.path, title: si.title, hex: '#' + si.hex };
+  return { kind: 'line', path: LINE_ICONS[slug] || LINE_ICONS.code, title: slug, hex: LINE_HEX[slug] || null };
 }
 // an icon placed at (x, y) with size s, in colour c
 export function iconSvg(ic, x, y, s, c, cls = '') {
@@ -224,11 +235,11 @@ export class Card {
       this.text(this.w - 30, 36, label, { size, fill: this.th.muted, anchor: 'end' }) + '</g>';
   }
   async svg(body, { title, desc, frame = true }) {
-    for (const ch of title + desc) void ch;       // title/desc are not drawn, so they need no glyphs
     const fonts = await fontFaces(this.chars);
     const style = `${fonts}text{font-family:J,ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}${this.css.join('')}` +
       `@media (prefers-reduced-motion:reduce){*{animation:none!important}}`;
-    const bg = frame ? `<rect x="0.5" y="0.5" width="${this.w - 1}" height="${this.h - 1}" rx="14" fill="${this.th.bg}" stroke="${this.th.border}"/>` : '';
+    // the card is filled with GitHub's own page colour and has no outline, so it melts into the README
+    const bg = frame ? `<rect width="${this.w}" height="${this.h}" fill="${this.th.bg}"/>` : '';
     return `<svg xmlns="http://www.w3.org/2000/svg" width="${this.w}" height="${this.h}" viewBox="0 0 ${this.w} ${this.h}" role="img" aria-labelledby="t d">` +
       `<title id="t">${esc(title)}</title><desc id="d">${esc(desc)}</desc><style>${style}</style>${bg}${body}</svg>\n`;
   }
