@@ -7,11 +7,11 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img src="profile/cards/stack-light.svg" width="100%" alt="Stack: Python, TypeScript, JavaScript, React, Vite, Three.js, GSAP, Django, PostgreSQL, Supabase, Playwright, pytest, GitHub Actions, Fedora, Gemini, Claude."></picture>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="Stats, all time: 102 commits, 23 PRs, 0 issues, 0 stars, 8 repos. Tower heights use a log scale."></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages by code size: Python 33.7%, TypeScript 20.1%, JavaScript 18.5%, HTML 10.0%, CSS 8.9%, Other 8.8%."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="Stats, all time: 139 commits, 23 PRs, 0 issues, 0 stars, 8 repos. Tower heights use a log scale."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages by code size: Python 34.1%, TypeScript 20.0%, JavaScript 18.7%, HTML 9.8%, CSS 8.8%, Other 8.7%."></picture>
 </p>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="131 contributions in the last year. Current streak 3 days (Dec 13 – Dec 15, 2026). Longest streak 3 days (Dec 13 – Dec 15, 2026)."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="168 contributions in the last year. Current streak 3 days (Dec 13 – Dec 15, 2026). Longest streak 3 days (Dec 13 – Dec 15, 2026)."></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-dark.svg"><img src="profile/cards/projects-light.svg" width="100%" alt="Projects: jobagent3mr, Emi, Wanderly, TruckOps."></picture>
 
