@@ -11,7 +11,7 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages by code size: Python 34.1%, TypeScript 20.0%, JavaScript 18.7%, HTML 9.8%, CSS 8.8%, Other 8.7%."></picture>
 </p>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="168 contributions in the last year. Current streak 3 days (Dec 13 – Dec 15, 2026). Longest streak 3 days (Dec 13 – Dec 15, 2026)."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="168 contributions in the last year. Current streak 0 days. Longest streak 3 days (Dec 13 – Dec 15, 2026)."></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-dark.svg"><img src="profile/cards/projects-light.svg" width="100%" alt="Projects: jobagent3mr, Emi, Wanderly, TruckOps."></picture>
 
